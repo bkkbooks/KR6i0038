@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR6i0038/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0038/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀彌勒上生兜率天經贊
+  identifiers:
+    krp: KR6i0038
+    cbeta: T38n1772
+    cbeta_old_id: T38n1772
+    authorityid: CA0001197
+    json_key: T1772
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T38/T38n1772.xml
+    old_id: T38n1772
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0038_000-T.yaml, hash: 'sha256:361eaf0273a8ca538ca61cb78d43db30b804391fe47ea6d587588da3c0a18508'}
+  - {seq: 1, filename: KR6i0038_001-T.yaml, hash: 'sha256:aa0556779648397af76f3cab1c62b1761e483dd23df57977cf30b2dcc5df53a9'}
+  - {seq: 2, filename: KR6i0038_002-T.yaml, hash: 'sha256:a6478e9d67fd3caa972bc19763368c2078b37720832c8c283d2f5d633e73a6b0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0038_000-T.markers.yaml, hash: 'sha256:c32897ac06b91d3943a2405f2825e8907a6e9d3aa3d4476a10e3a33152d22b76'}
+  - {seq: 1, role: markers, filename: assets/KR6i0038_001-T.markers.yaml, hash: 'sha256:caeb152270cfddb921c30732d22c4bd9a2ccb9acaeb8eb99a7e030dc0e8da43d'}
+  - {seq: 2, role: markers, filename: assets/KR6i0038_002-T.markers.yaml, hash: 'sha256:d0862c5ecbdabfcd722ae710a6d28a7b4db54c7bbeacca8e3c0989f0c7df6400'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0038_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 20128
+  label: 觀彌勒菩薩上兜率天經題序
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0038_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 18041
+  label: 觀彌勒上生兜率天經贊卷下
+  type: juan
+  level: 1
+hash: sha256:d03ccfa1ab04e681fa201ca239aa56bf8bbc47db45eff7910943c2defe05911f

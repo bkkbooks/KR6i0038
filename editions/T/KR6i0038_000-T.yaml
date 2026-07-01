@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0038/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀彌勒上生兜率天經贊
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T38/T38n1772.xml
+    old_id: T38n1772
+hash: sha256:361eaf0273a8ca538ca61cb78d43db30b804391fe47ea6d587588da3c0a18508
